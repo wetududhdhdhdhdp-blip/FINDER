@@ -1,0 +1,37 @@
+import type { SourceDefinition } from "@/lib/search-types"
+
+export const SOURCES: SourceDefinition[] = [
+  { id: 1, name: "ResearchGate", field: "B", mode: "manual", url: "https://www.researchgate.net/search/publication?q=" },
+  { id: 2, name: "Nature Scientific Data", field: "A", mode: "europepmc", journal: "Sci Data", url: "https://www.nature.com/sdata/" },
+  { id: 3, name: "Nature npj Digital Medicine", field: "A", mode: "europepmc", journal: "NPJ Digit Med", url: "https://www.nature.com/npjdigitalmed/" },
+  { id: 4, name: "BDJ Open", field: "A", mode: "europepmc", journal: "BDJ Open", url: "https://www.nature.com/bdjopen" },
+  { id: 5, name: "PubMed Central (PMC)", field: "A", mode: "europepmc", url: "https://pmc.ncbi.nlm.nih.gov/" },
+  { id: 6, name: "PMC Open Access Subset", field: "A", mode: "europepmc", url: "https://europepmc.org/" },
+  { id: 7, name: "IntechOpen", field: "A", mode: "scrape", domain: "intechopen.com", url: "https://www.intechopen.com/search?query=" },
+  { id: 8, name: "PLOS ONE", field: "A", mode: "europepmc", journal: "PLoS One", url: "https://journals.plos.org/plosone/search?q=" },
+  { id: 9, name: "BMC Oral Health", field: "A", mode: "europepmc", journal: "BMC Oral Health", url: "https://bmcoralhealth.biomedcentral.com/search?query=" },
+  { id: 10, name: "MDPI Dentistry Journal", field: "A", mode: "europepmc", journal: "Dent J (Basel)", url: "https://www.mdpi.com/search?q=" },
+  { id: 11, name: "Frontiers in Oral Health", field: "A", mode: "europepmc", journal: "Front Oral Health", url: "https://www.frontiersin.org/search?query=" },
+  { id: 12, name: "Cureus", field: "A", mode: "europepmc", journal: "Cureus", url: "https://www.cureus.com/search?q=" },
+  { id: 13, name: "The Open Dentistry Journal", field: "A", mode: "scrape", domain: "opendentistryjournal.com", url: "https://opendentistryjournal.com/search.php?search=" },
+  { id: 14, name: "International Journal of Dentistry Research", field: "A", mode: "scrape", domain: "dentistryscience.com", url: "https://www.dentistryscience.com/search?q=" },
+  { id: 15, name: "Springer Nature Link", field: "A", mode: "crossref", domain: "link.springer.com", url: "https://link.springer.com/search?query=" },
+  { id: 16, name: "MorphoSource", field: "B", mode: "scrape", domain: "morphosource.org", url: "https://www.morphosource.org/catalog/media?search_field=all_fields&q=" },
+  { id: 17, name: "NIH 3D", field: "B", mode: "scrape", domain: "3d.nih.gov", url: "https://3d.nih.gov/discover?search=" },
+  { id: 18, name: "Health Icons", field: "B", mode: "scrape", domain: "healthicons.org", url: "https://healthicons.org/search?q=" },
+  { id: 19, name: "Bioicons", field: "B", mode: "scrape", domain: "bioicons.com", url: "https://bioicons.com/?query=" },
+  { id: 20, name: "SMART Servier Medical Art", field: "B", mode: "scrape", domain: "smart.servier.com", url: "https://smart.servier.com/?s=" },
+  { id: 21, name: "SciDraw.io", field: "B", mode: "scrape", domain: "scidraw.io", url: "https://scidraw.io/?search=" },
+  { id: 22, name: "Sketchfab (CC only)", field: "B", mode: "scrape", domain: "sketchfab.com", url: "https://sketchfab.com/search?q=" },
+  { id: 23, name: "Zenodo", field: "B", mode: "zenodo", url: "https://zenodo.org/search?q=" },
+  { id: 24, name: "Figshare", field: "B", mode: "figshare", url: "https://figshare.com/search?q=" },
+  { id: 25, name: "Dryad", field: "B", mode: "scrape", domain: "datadryad.org", url: "https://datadryad.org/search?q=" },
+  { id: 26, name: "Wikimedia Commons", field: "B", mode: "wikimedia", url: "https://commons.wikimedia.org/w/index.php?search=" },
+  { id: 27, name: "Wellcome Collection", field: "B", mode: "scrape", domain: "wellcomecollection.org", url: "https://wellcomecollection.org/search/images?query=" },
+  { id: 28, name: "Smithsonian Open Access", field: "B", mode: "scrape", domain: "si.edu", url: "https://www.si.edu/search?edan_q=" },
+  { id: 29, name: "Open-i (NIH)", field: "A", mode: "europepmc", url: "https://openi.nlm.nih.gov/gridquery?q=" },
+  { id: 30, name: "Wiley Open Access Dentistry", field: "A", mode: "crossref", domain: "onlinelibrary.wiley.com", url: "https://onlinelibrary.wiley.com/action/doSearch?AllField=" },
+  { id: 31, name: "SciELO & J-STAGE", field: "A", mode: "crossref", url: "https://search.scielo.org/?q=" },
+]
+
+export const getSource = (id: number) => SOURCES.find((source) => source.id === id)
